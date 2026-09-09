@@ -6,4 +6,5 @@ The application supports essential operations including adding, deleting, modify
 The project follows a modular programming architecture, with different functionalities organized into separate source files, making the code clean, maintainable, reusable, and easy to extend. Makefile is used to automate the compilation and linking process, simplifying project building and ensuring efficient dependency management.
 
 **Language** : C
+
 **Concepts** : Linked list, Dynamic Memory Allocation, File Handling, Makefile
