@@ -2,9 +2,8 @@
 void stud_add(stu **ptr)
 {
 stu *new,*last;
-static int rollno=1;
 new=malloc(sizeof(stu));
-new->rollno=rollno++;
+new->rollno=1;
 printf("Enter Name and Percentage\n");
 scanf("%s %f",new->name,&new->percentage);
 new->next=0;
@@ -15,6 +14,8 @@ else
 last=*ptr;
 while(last->next)
 last=last->next;
+new->rollno=last->rollno+1;
 last->next=new;
 }
 }
+
